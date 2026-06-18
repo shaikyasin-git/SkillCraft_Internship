@@ -1,0 +1,61 @@
+=================================================
+SKILLCRAFT TECHNOLOGY - MACHINE LEARNING TASK 03
+=================================================
+
+Project Title:
+Cat and Dog Image Classification using Support Vector Machine (SVM)
+
+Objective:
+Develop an image classification model capable of classifying cat and dog images using Support Vector Machine.
+
+Dataset:
+Kaggle Cats and Dogs Dataset (PetImages)
+
+Dataset Categories:
+- Cat
+- Dog
+
+Image Preprocessing:
+1. Images loaded from dataset folders.
+2. Converted to grayscale.
+3. Resized to fixed dimensions.
+4. Corrupted images skipped automatically.
+
+Feature Extraction:
+Histogram of Oriented Gradients (HOG)
+
+Classifier:
+Support Vector Machine (SVM)
+Kernel: RBF
+
+Total Samples: 2999
+Training Samples: 2399
+Testing Samples: 600
+
+Accuracy Score: 0.7000
+
+Classification Report:
+
+              precision    recall  f1-score   support
+
+           0       0.70      0.70      0.70       300
+           1       0.70      0.70      0.70       300
+
+    accuracy                           0.70       600
+   macro avg       0.70      0.70      0.70       600
+weighted avg       0.70      0.70      0.70       600
+
+
+Generated Output Files:
+1. accuracy_result.txt
+2. model_report.txt
+3. confusion_matrix.png
+
+Conclusion:
+The project successfully implemented Cat and Dog image classification using HOG feature extraction and Support Vector Machine classification.
+
+Future Improvements:
+- Deep Learning CNN Models
+- Transfer Learning
+- Data Augmentation
+- Hyperparameter Optimization

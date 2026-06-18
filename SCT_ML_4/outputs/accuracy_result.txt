@@ -1,0 +1,7 @@
+Accuracy Score: 1.0000
+
+Accuracy Percentage: 100.00%
+
+Model: Support Vector Machine (SVM)
+Feature Extraction: Histogram of Oriented Gradients (HOG)
+Dataset: LeapGestRecog Dataset

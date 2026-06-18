@@ -1,0 +1,58 @@
+SKILLCRAFT ML TASK 1 REPORT
+==================================================
+
+PROJECT TITLE:
+House Price Prediction Using Linear Regression
+
+OBJECTIVE:
+To predict house prices using housing characteristics such as living area, number of bedrooms, and number of bathrooms.
+
+DATASET:
+Ames Housing Dataset
+
+FEATURES USED:
+1. GrLivArea
+2. BedroomAbvGr
+3. FullBath
+
+MACHINE LEARNING MODEL:
+Linear Regression
+
+MODEL PERFORMANCE:
+
+MAE  : 35788.06
+MSE  : 2806426667.25
+RMSE : 52975.72
+R²   : 0.6341
+
+GENERATED OUTPUTS:
+
+1. Validation Predictions (validation_predictions.csv)
+2. Final Submission File (final_submission.csv)
+3. Actual vs Predicted Plot
+4. Residual Plot
+5. Living Area vs Price Plot
+6. Bedrooms vs Price Plot
+7. Bathrooms vs Price Plot
+8. Trained Model File (linear_regression_model.pkl)
+9. Scaler File (scaler.pkl)
+
+PROJECT WORKFLOW:
+
+1. Data Exploration
+2. Data Preprocessing
+3. Feature Selection
+4. Feature Scaling
+5. Model Training
+6. Model Evaluation
+7. Prediction Generation
+8. Model Persistence
+
+CONCLUSION:
+
+The Linear Regression model was successfully trained and evaluated for house price prediction. The project demonstrates the complete Machine Learning workflow including data exploration, preprocessing, model training, evaluation, prediction generation, and model persistence.
+
+The project satisfies all requirements specified in SkillCraft Technology Machine Learning Internship Task 1.
+
+==================================================
+END OF REPORT

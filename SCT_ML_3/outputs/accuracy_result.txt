@@ -1,0 +1,7 @@
+Accuracy Score: 0.7000
+
+Model: Support Vector Machine (SVM)
+Feature Extraction: Histogram of Oriented Gradients (HOG)
+Dataset: Kaggle Cats and Dogs Dataset (PetImages)
+
+Confusion Matrix Generated Successfully.

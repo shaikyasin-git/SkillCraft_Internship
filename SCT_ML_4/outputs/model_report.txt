@@ -1,0 +1,62 @@
+=================================================
+SKILLCRAFT TECHNOLOGY - MACHINE LEARNING TASK 04
+=================================================
+
+Project Title:
+Hand Gesture Recognition using Support Vector Machine (SVM)
+
+Objective:
+Develop a hand gesture recognition model capable of identifying and classifying different hand gestures from image data.
+
+Dataset:
+LeapGestRecog Dataset
+
+Number of Gesture Classes:
+10
+
+Image Preprocessing:
+1. Images loaded from dataset folders.
+2. Converted to grayscale.
+3. Resized to fixed dimensions.
+4. Corrupted images skipped automatically.
+
+Feature Extraction:
+Histogram of Oriented Gradients (HOG)
+
+Classifier:
+Support Vector Machine (SVM)
+Kernel: RBF
+
+Total Samples: 5000
+Training Samples: 4000
+Testing Samples: 1000
+
+Accuracy Score: 1.0000
+Accuracy Percentage: 100.00%
+
+Classification Report:
+
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00       100
+           1       1.00      1.00      1.00       100
+           2       1.00      1.00      1.00       100
+           3       1.00      1.00      1.00       100
+           4       1.00      1.00      1.00       100
+           5       1.00      1.00      1.00       100
+           6       1.00      1.00      1.00       100
+           7       1.00      1.00      1.00       100
+           8       1.00      1.00      1.00       100
+           9       1.00      1.00      1.00       100
+
+    accuracy                           1.00      1000
+   macro avg       1.00      1.00      1.00      1000
+weighted avg       1.00      1.00      1.00      1000
+
+Generated Output Files:
+1. accuracy_result.txt
+2. model_report.txt
+3. confusion_matrix.png
+
+Conclusion:
+Successfully developed a Hand Gesture Recognition system using HOG feature extraction and Support Vector Machine classification.
